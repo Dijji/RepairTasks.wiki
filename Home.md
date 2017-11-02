@@ -8,7 +8,7 @@ A correctly configured task also has three to five separate registry entries, on
 
 The solution to the problem is to delete the registry entries and XML file from Windows, and reinstall the task by passing a copy of the XML file to the system utility ‘schtasks’.
 
-Note that Windows 10 will never suffer from this problem, as it copies all the data from the XML file into the registry. For details, see [Repair Tasks and Windows 10](RepairTasksWindows10).
+Note that Windows 10 will never suffer from this problem, as it copies all the data from the XML file into the registry. For details, see [Repair Tasks and Windows 10](Repair-Tasks-and-Windows-10).
 
 The program supplied by this project, RepairTasks, looks like this:
 
