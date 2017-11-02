@@ -1,4 +1,4 @@
-if you are dealing with problems having reverted from Windows 10 to Windows 7 or 8.1, and you are in a hurry, you can try this [Walk-through](Walk-through.md).  For the full story, read on.
+if you are dealing with problems having reverted from Windows 10 to Windows 7 or 8.1, and you are in a hurry, you can try this [Walk-through](Walk-through).  For the full story, read on.
 
 Firstly, we will need to understand a little about how tasks are described in Windows.
 
@@ -34,6 +34,6 @@ Sometimes, task file installations will fail. When Windows 10 is reverted to Win
 * Tasks that occur only on Windows 10 are listed here: [Windows 10 only tasks](Windows-10-only-tasks). If anybody encounters other tasks that they think should be on this list, please let me know.
 In general, use Repair with 'Recycle existing tasks' when you can, because it preserves existing settings.
 
-_This page describes version 3.3. For version 2.2, see_ [Version 2.2](Version-2.2).  _For the beta release see_  [Beta version](Beta-version)
+This page describes version 3.3. For version 2.2, see [Version 2.2](Version-2.2).  For the beta release see [Beta version](Beta-version)
 
 
