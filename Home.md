@@ -12,7 +12,7 @@ Note that Windows 10 will never suffer from this problem, as it copies all the d
 
 The program supplied by this project, RepairTasks, looks like this:
 
-![](https://github.com/Dijji/RepairTasks/blob/master/docs/Documentation_RepairTasksV31.png)
+![](https://user-images.githubusercontent.com/27084934/32337777-d4ffd012-bfea-11e7-8fa8-c4473a2aec1f.JPG)
 
 To start it, first copy the two files from RepairTasks.zip to a folder of your choice and then run RepairTasks.exe. The copying step is recommended because RepairTasks must run with administrative privileges, and some users have found that it will not do so if run from within the zip file.
 
